@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="96" fill="#120a06"/>
-<g fill="#f0821f">
-<path d="M92 296 C120 250 180 214 246 210 C300 207 340 226 372 250 L420 216 L410 268 L446 292 L396 306 C368 340 316 356 258 352 C196 348 136 330 92 296 Z"/>
-<path d="M232 212 C246 186 266 172 292 168 C282 190 274 204 268 214 Z"/>
-</g><circle cx="170" cy="272" r="11" fill="#120a06"/>
+<rect width="512" height="512" fill="#f0821f"/>
+<path d="M150 252 A112 112 0 0 1 372 252" fill="#fff" stroke="#1a0d05" stroke-width="16"/>
+<path d="M120 330 C120 250 190 212 290 212 C350 212 400 238 430 276 L468 256 L456 308 L486 342 L436 352 C410 386 356 404 300 404 C222 404 152 382 120 330 Z" fill="#fff" stroke="#1a0d05" stroke-width="16" stroke-linejoin="miter"/>
+<rect x="152" y="238" width="236" height="30" fill="#1a0d05"/>
+<rect x="228" y="302" width="34" height="34" fill="#1a0d05"/>
+<g stroke="#1a0d05" stroke-width="10">
+<line x1="200" y1="182" x2="230" y2="152"/>
+<line x1="245" y1="177" x2="275" y2="147"/>
+<line x1="290" y1="182" x2="320" y2="152"/>
+</g>
 </svg>
