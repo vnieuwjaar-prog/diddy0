@@ -1,7 +1,7 @@
 {
   "name": "DIDDY 0",
   "short_name": "DIDDY 0",
-  "start_url": "./diddy0.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f0716",
   "theme_color": "#7b2cbf",
